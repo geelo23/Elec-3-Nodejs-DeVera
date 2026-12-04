@@ -1,0 +1,9 @@
+{
+  "name": "n4-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Basic Node.js HTTP server with simple routes",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

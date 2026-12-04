@@ -61,6 +61,16 @@ node .\index.js list
 
 [View N3 files](set1/n3-file-manager/)
 
+## Set 2 Activities
+
+Set 2 contains three projects using Node.js's built-in `http` module:
+
+- **N4 - Basic HTTP server:** home, about, contact, and 404 pages. [View N4 files](set2/n4-server/)
+- **N5 - REST-style students API:** [View N5 files](set2/n5-api/)
+- **N6 - Students API with middleware and endpoint tests:** [View N6 files](set2/n6-middleware/)
+
+See the [Set 2 README](set2/README.md) for run instructions and the N6 explanation.
+
 ## Screenshots
 
 ### N1 - Project Setup
