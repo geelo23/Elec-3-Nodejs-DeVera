@@ -1,0 +1,9 @@
+{
+  "name": "n5-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "REST-style students API using Node.js http",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
